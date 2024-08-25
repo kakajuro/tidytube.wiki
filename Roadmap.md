@@ -1,4 +1,4 @@
 - [ ] Support multiple languages 
-    - [ ] Be able to remove UI elements in different languages
+    - [ ] Be able to remove UI elements in different languages (internal support)
     - [ ] Extension localisation
 - [ ] Redesign Options Page
