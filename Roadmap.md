@@ -2,3 +2,4 @@
     - [ ] Be able to remove UI elements in different languages (internal support)
     - [ ] Extension localisation
 - [ ] Redesign Options Page
+- [ ] Redesign Popup Page
