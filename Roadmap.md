@@ -3,3 +3,6 @@
     - [ ] Extension localisation
 - [ ] Redesign Options Page
 - [ ] Redesign Popup Page
+
+- [ ] Document how to add features
+- [ ] Document how to add language adapters
